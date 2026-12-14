@@ -1,7 +1,6 @@
-A 3d environment built in unreal engine 5.<br><br>
-Installation:<br>
-	Windows - Download from https://nuorpheus.itch.io/generic-controller, unzip and it's ready.<br>
-	Linux - Clone the repository, then open through unreal engine 5.8 run it through the editor or package it and run it through that executable.
+Widechomik: The Eight Chomiks
+https://nuorpheus.itch.io/theeightchomiks
+Build Pendng
 
 [![CC BY-NC 4.0][cc-by-nc-image]][cc-by-nc]
 
